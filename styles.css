@@ -1,0 +1,70 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.logo, .icon{
+    filter:invert(1);
+}
+
+#logo{
+    height: 30px;
+    width: auto;
+}
+
+.icon{
+    height: 15px;
+    width: auto;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+body{
+    height: 100vh;
+    font-family:"Roboto", sans-serif;
+}
+
+.wrapper{
+    display: grid;
+    grid-template-columns: 0.4fr 1fr 1fr;
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.sidebar{
+    grid-row: 1/4;
+    grid-column: 1;
+    background-color: #1992d4;
+    color: white;
+    font-weight: 600;
+    padding: 10px;
+}
+
+.sidebar > div{
+    display: flex;
+    font-size: 1.2rem;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+li{
+    display: flex;
+    align-items: center;
+}
+
+
+
+.header{
+    grid-row: 1;
+    grid-column: 2/4;
+    background-color: red;
+}
+
+.content{
+    background-color: yellow;
+    grid-column: 2/-1;
+    grid-row: 2/-1;
+}
